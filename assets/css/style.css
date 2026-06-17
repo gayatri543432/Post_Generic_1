@@ -1,0 +1,27 @@
+#spinner{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 9999;
+}
+button{
+    cursor: pointer;
+}
+.bg .card{
+    background-color: rgb(112, 109, 109);
+}
+
+.card-header h3{
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+body{
+    background-color: rgb(214, 208, 216);
+}
+.card{
+    background-color: rgb(48, 30, 75);
+    box-shadow: 0 12px 12px rgba(8, 7, 7, 0.2);
+    color: white;
+}
