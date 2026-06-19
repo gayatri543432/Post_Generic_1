@@ -10,6 +10,7 @@ button{
 }
 .bg .card{
     background-color: rgb(112, 109, 109);
+    border: 2px solid black;
 }
 
 .card-header h3{
